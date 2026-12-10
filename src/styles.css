@@ -117,7 +117,7 @@ html {
    display: flex;
    align-items: center;
    flex-direction: column;
-   min-height: 153vh;
+   min-height: 170vh;
    
    
    
@@ -552,6 +552,9 @@ html {
 
   }
 
+  .contactme {
+    gap: 0rem;
+  }
   
   .profilepicture {
     max-width: 90%;
@@ -599,6 +602,7 @@ html {
 
   .hero {
     max-width: 100%;
+    min-height: 140vh;
   }
 
   .hero {
@@ -709,6 +713,7 @@ html {
     justify-content: center;
     align-items: flex-start;
     padding: 1rem;
+    padding-bottom: 0rem;
   }
   
   .devicon-linkedin-plain, .devicon-github-original{
@@ -728,7 +733,6 @@ html {
 
   .hero3 {
     padding-top: 0rem;
-    
     
   }
  
@@ -762,6 +766,10 @@ html {
   .contactmetitle {
     font-size: 3rem;
     align-self: center;
+  }
+
+  .contactsection {
+    gap: 1rem;
   }
 
   .contactsection-icon-container {
@@ -883,7 +891,7 @@ html {
     align-items: center;
     flex-direction: column;
     min-height: 0vh;
-    padding-bottom: 12rem;
+    padding-bottom: 16rem;
     
     
     
@@ -901,6 +909,33 @@ html {
     grid-template-columns: 1fr 1fr;
     gap: 5rem 3rem;
     max-width: 100%;
+  }
+
+  .cardshape-text {
+    font-size: 3rem;
+  }
+
+  .cardtitle {
+    font-size: 1.3rem;
+  }
+
+  .cardicons {
+    gap: 1.3rem;
+    padding-top: 0.5rem;
+  }
+
+  .cardtext {
+    font-size: 1rem;
+  }
+
+  .cardtextwrapper {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .cardtitlewrapper {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
   
   .title-wrapper {
@@ -922,13 +957,12 @@ html {
     align-items: flex-start;
     justify-content: space-around;
     gap: 2rem;
-    height: 67vh;
   }
  
   .profilepicture2 {
-    height: 700px;
-    max-height: 100%;
-    width: 30%;
+    height: 500px;
+    width: 300px;
+    flex-basis: 0px;
   }
 
   .hero3 {
@@ -942,6 +976,15 @@ html {
    .devicon-github-original, .devicon-linkedin-plain{
     font-size: 2.7rem;
    }
+
+   .card-icon {
+    font-size: 1.5rem;
+  }
+
+  .external-link {
+    max-width: 1.5rem;
+  }
+  
   
    .icon {
     max-width: 2rem;
@@ -1023,6 +1066,8 @@ html {
     
   }
 
+
+  
  
   
  }
@@ -1088,6 +1133,11 @@ html {
    .devicon-github-original, .devicon-linkedin-plain{
     font-size: 3.3rem;
    }
+
+   .card-icon {
+    font-size: 1.5rem;
+   }
+  
 
    .contact-icons {
     gap: 3.8rem;
@@ -1172,6 +1222,10 @@ html {
    
    .devicon-github-original, .devicon-linkedin-plain{
     font-size: 3rem;
+   }
+
+   .card-icon {
+    font-size: 1.5rem;
    }
   
    .icon {
