@@ -315,7 +315,7 @@ html {
    display: flex;
    align-items: center;
    justify-content: center;
-   
+   position: relative;
    
  }
 
@@ -565,11 +565,13 @@ html {
   .name {
     position: absolute;
     z-index: 1;
-    font-size: 4rem;
+    left: 5%;
+    bottom: -2rem;
+    margin: 0;
+    font-size: clamp(3rem, 8vw, 9rem);
     color: #000000;
-    transform: translateX(-120px) translateY(-200px);
     text-shadow: -5px -5px 0 #ffffff;
-    max-width: 20px;
+    
   
    }
 
